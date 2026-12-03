@@ -125,7 +125,13 @@ INITIAL_DATA = [
         "Tanggal_Buyback": datetime.date(2025, 9, 4),
         "Catatan": "Untuk Bamed Clinic Menteng"
     },
-    {"NO": 18, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "100-7017-016", "DESCRIPTION": "ASSY, SHG, REVLITE/MEDLITE", "QTY": 1},
+    {
+        "NO": 18, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "100-7017-016", 
+        "DESCRIPTION": "ASSY, SHG, REVLITE/MEDLITE", "QTY": 1,
+        "Qty_Buyback": 1, "Status": "Sudah",
+        "Tanggal_Buyback": datetime.date(2026, 12, 1),
+        "Catatan": "RS Premiere Jatinegara"
+    },
     {"NO": 19, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "100-7017-016", "DESCRIPTION": "ASSY, SHG, REVLITE/MEDLITE", "QTY": 1},
     {"NO": 20, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "100-7012-052", "DESCRIPTION": "HANDPIECE 10 MM", "QTY": 2},
     {"NO": 21, "PRINCIPAL": "CYNOSURE", "PART NUMBER": "809-5000-033", "DESCRIPTION": "EYEWEAR, ALEX 755NM, ND:YAG (1064NM, RB) (OPERATOR)", "QTY": 4},
